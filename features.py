@@ -25,7 +25,7 @@ EQUIPMENT = ["ac", "power_steering", "power_mirror", "power_window"]
 
 def clean(raw: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Return the cleaned adverts and a log of the row count after each step."""
-    log = [("Raw file", len(raw), "Original Kaggle CSV")]
+    log = [("Raw file", len(raw), "Original dataset CSV")]
 
     # Column names and types
     df = raw.drop(columns=[c for c in raw.columns if c.startswith("Unnamed")])
