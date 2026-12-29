@@ -1,0 +1,6 @@
+Step,Rows left,Note
+Raw file,9788,Original Kaggle CSV
+"Drop index, mileage and condition columns",9788,"Columns only, no rows lost"
+Remove repeated adverts,9533,Identical apart from the date
+Remove prices that look calculated,8440,Not a multiple of Rs 500
+Keep cars made in 1980 or later,8367,Vintage cars are out of scope
